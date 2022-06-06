@@ -1,6 +1,19 @@
 
 Welcome to the wiki page! 
 
-This folder contains code I mainly wrote from my Python class - all of which are maths themed. 
+This folder contains code I mainly wrote from my Python class - all of which are maths-themed. 
+Currently, there are 2 files in this repository. 
 
+
+
+**Recamans_Sequence_As_Semicircles.py**
+
+> [Recamán's sequence](https://en.wikipedia.org/wiki/Recam%C3%A1n%27s_sequence#:~:text=0%2C%201%2C%203%2C%206,225%2C%20155%2C%20...) is a sequence of integers that can be expressed graphically as semicircles connecting from one term to the next, hence this python code does. 
+
+![image](https://user-images.githubusercontent.com/106987218/172207990-c79a8b9e-a6cc-4610-a260-4c8c43ddf76c.png)
+
+
+**Row_Echelon_Calc.py**
+
+> [Row echelon form](https://en.wikipedia.org/wiki/Row_echelon_form) is achieved using the Gaussian elimination technique. This converts a matrix to that diagonally it contains 1s and contains 0s to its left. 
 
