@@ -26,3 +26,9 @@ However, I do ask that students want to copy my code (maybe you have the same as
 * Help sheet: [Link](https://github.com/JanOnBread/Math_and_Stats/wiki/Row_Echelon_calc)
 > [Row echelon form](https://en.wikipedia.org/wiki/Row_echelon_form) is achieved using the Gaussian elimination technique. This converts a matrix to that diagonally it contains 1s and contains 0s to its left. 
 
+
+
+**Blackjack.py**
+* Code : [Link](https://github.com/JanOnBread/Math_and_Stats/blob/main/Blackjack.py)
+* Help sheet: None
+> I don' think this is the proper way to play [BlackJack](https://en.wikipedia.org/wiki/Blackjack) (I wrote it without knowing how to play blackjack haha). However! It's some sort of card game 😅 
