@@ -3,8 +3,15 @@ Welcome to the wiki page!
 
 This folder contains code I mainly wrote from my Python class - all of which are maths-themed. 
 Currently, there are 2 files in this repository. 
+***
+# Usage 
 
+Code may be used for personal use and commercial use. Please credit me if possible. 
+However, I do ask that students want to copy my code (maybe you have the same assignments as me), though I don't refrain you from doing so, I do recommend you understand what you are copying for your benifit. 
 
+***
+
+## Code
 
 **Recamans_Sequence_As_Semicircles.py**
 
