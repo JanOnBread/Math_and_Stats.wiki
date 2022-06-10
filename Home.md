@@ -2,7 +2,7 @@
 Welcome to the wiki page! 
 
 This folder contains code I mainly wrote from my Python class - all of which are maths-themed. 
-Currently, there are 2 files in this repository. 
+Currently, there are 3 files in this repository. 
 
 # Usage 
 
