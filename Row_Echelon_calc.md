@@ -25,7 +25,7 @@ us 0 to represent the 1st row. )
 ***
 ## AUTO 
 
-**AUTOMATICALLY  CONVERT TO ROW ECHELON:** `solve()`
+**AUTOMATICALLY  CONVERT TO ROW ECHELON FORM:** `solve()`
 * Converts the current matrix to row echelon form automatically (steps will be recorded)
 
  
