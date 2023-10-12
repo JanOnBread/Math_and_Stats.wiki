@@ -6,8 +6,8 @@ Here is what the calculator can do/ help sheet:
 # STEPS
 
 * Run the code (and hope nothing breaks) All input should be done in the console.
-*	Input the row and col number when asked (it should always be row < row+1=col 
-    ie 3 rows, 4 colours 4 rows and 5 col)
+*	Input the row and col number when asked (it should always be row < row + 1=col 
+    ie 3 rows, 4 col or 4 rows and 5 col)
 *	Input each digit reading left to right, top to bottom. 
     You can input negative numbers but not fractions. Please try to convert your 
     fraction to a decimal
